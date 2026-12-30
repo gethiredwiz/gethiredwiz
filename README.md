@@ -1,2 +1,2 @@
 # GetHiredWiz
-Public repository for bug reporting and distributables
+Public repository for Chrome extension distributables
